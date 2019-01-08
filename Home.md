@@ -1,5 +1,5 @@
 # Estudo de Data Science e Big Data
 
-## Data Sciente
+## Data Science
 
 ## Big Data
